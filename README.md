@@ -3,10 +3,10 @@ A python desktop app that sorts messy folders into categories, with preview and 
 A simple desktop app that tidies a messy folder, such as desktop or downloads, by sorting its files into category folders. 
 
 ## How it works 
-- choose a folder
-- click "preview" to see where each file would go. Nothing is moved yet
-- untick "preview mode" and click **"organize now"**
-- changed your mind? Click **"undo last run"**
+1) choose a folder
+2) click "preview" to see where each file would go. Nothing is moved yet
+3) untick "preview mode" and click **"organize now"**
+4) changed your mind? Click **"undo last run"**
 
 Files are sorted by their extension into: documents, images, videos, music, archives, code, installers and others.
 

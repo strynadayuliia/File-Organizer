@@ -2,6 +2,9 @@
 A python desktop app that sorts messy folders into categories, with preview and undo.
 A simple desktop app that tidies a messy folder, such as desktop or downloads, by sorting its files into category folders. 
 
+## Preview
+![Smart File Organizer showing a preview of files to be sorted](preview.png)
+
 ## How it works 
 1) choose a folder
 2) click "preview" to see where each file would go. Nothing is moved yet
